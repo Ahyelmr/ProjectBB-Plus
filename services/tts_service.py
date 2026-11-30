@@ -39,9 +39,9 @@ class TTSService:
                 spoken_type = "Dine In"
 
         if spoken_type:
-            self.speak(f"{spoken_type} {parsed_num} is ready for pickup.")
+            self.speak(f"Big Boyz Order {spoken_type} {parsed_num} is ready for pickup.")
         else:
-            self.speak(f"{parsed_num} is ready for pickup.")
+            self.speak(f"Big Boyz Order {parsed_num} is ready for pickup.")
 
     def speak(self, message: str) -> None:
         """Pushes any announcement string onto the background TTS queue."""
